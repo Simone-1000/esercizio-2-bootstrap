@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <!-- css bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Icone bootstrap -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- Style.css -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="bg-dark">
+
+    <!-- nav-->
+<nav class="navbar navbar-expand-lg bg-light-subtle position-fixed top-0 w-100">
+  <div class="container">
+    
+    <a class="navbar-brand position-absolute start-0" href="#">Blog cinema</a>
+
+    <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Chi siamo</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contatti</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- header -->
+ <header class="container">
+    <div class="row vh-100 justify-content-center align-items-center">
+        <div class="col-12">
+        <h1 class="text-white text-center">Blog Cinema</h1>
+        </div>
+    </div>
+ </header>
+
+
+ <!-- section -->
+    <section class="container">
+         <div class="row">
+            <div class="col-12">
+                <h2 class="text-white text-center">Hero center</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- main -->
+
+
+  <main>
+    <div class="container">
+      <div class="row">
+         <div class="col-md-4 mb-4 card">
+          <h2>Shining</h2>
+         <img src="./media/Shining.jpg" class="card-img-top img-fluid" alt="Shining">
+         <div class="card-body">
+         <p class="card-text">Shining è un film del 1980 co-scritto, diretto e prodotto da Stanley Kubrick.Basato sull'omonimo romanzo di Stephen King nel 1977, il film, che ha come interpreti principali Jack Nicholson, Shelley Duvall e Danny Lloyd, narra il dramma della famiglia Torrance, che deve svernare in totale isolamento in un hotel in alta montagna, teatro di eventi inquietanti e soprannaturali che portano il padre Jack a impazzire, manifestando istinti omicidi. Il figlio, il piccolo Danny, dimostra di possedere un complesso di facoltà extrasensoriali, qui denominate the shining (tradotto come "la luccicanza"), che lo portano ad avere visioni dell'oscuro passato del luogo e degli eventi futuri.</p>
+         </div>       
+      </div>
+        <div class="col-md-4 mb-4 card">
+            <h2>Sette anime</h2>
+          <img src="./media/Sette anime.jpg" class="card-img-top img-fluid" alt="Sette anime">
+          <div class="card-body">
+          <p class="card-text">Sette anime è un film del 2008 diretto da Gabriele Muccino con protagonista Will Smith.Ben Thomas (Will Smith), perseguitato dal senso di colpa per aver causato un incidente mortale, decide di espiare la propria colpa cambiando la vita di sette sconosciuti meritevoli attraverso donazioni e aiuti concreti. Il suo piano, però, viene complicato dall'innamoramento per una donna malata, portandolo a un estremo sacrificio finale.</p></p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4 card">
+            <h2>Blow</h2>
+          <img src="./media/Blow.jpg" class="card-img-top img-fluid" alt="Blow">
+          <div class="card-body">
+          <p class="card-text">Blow è un film del 2001 diretto da Ted Demme. Narra l'ascesa e la caduta di George Jung (Johnny Depp), un giovane americano che negli anni '70 diventa il principale importatore di cocaina negli USA per Pablo Escobar. Passato dalla marijuana al traffico di alto livello, accumula ricchezze enormi per poi perdere tutto — famiglia e libertà — a causa di tradimenti e un lungo ergastolo.</p>
+          </div>
+      </div>
+    </div>
+  </main>
+
+
+  <!-- carousel -->
+<section>
+  <div class="container">
+    <div class="row">
+      <div id="carouselExampleCaptions" class="col-12 carousel slide">
+        <h2 class="text-white text-center">Altri film da vedere</h2>
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./media/La vita è bella.jpg" class="d-block w-100" alt="La vita è bella copertina">
+      <div class="carousel-caption d-none d-md-block">
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./media/Shutter island.jpg" class="d-block w-100" alt="Shutter Island">
+      <div class="carousel-caption d-none d-md-block">
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./media/Endgame.jpg" class="d-block w-100" alt="Endgame">
+      <div class="carousel-caption d-none d-md-block">
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- section -->
+    <section class="container">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="text-white text-center">Contattaci</h2>
+            </div>
+            <div class="col-12">
+                <form class="d-flex flex-column align-items-center">
+                    <input type="text" class="form-control mb-3 w-50" placeholder="Nome">
+                    <input type="email" class="form-control mb-3 w-50" placeholder="Email">
+                    <textarea class="form-control mb-3 w-50" rows="5" placeholder="Messaggio"></textarea>
+                    <button type="submit" class="btn btn-primary">Invia</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- accordion -->
+     <section>
+  <div class="container">
+    <div class="row">
+      <div class="accordion col-12" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Il blog contiene spoiler?
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>Il blog non contiene spoiler.</strong> Tutti i contenuti sono rilasciati con il massimo rispetto per i lettori e per la privacy dei personaggi. Non vengono rilasciati spoiler o informazioni che potrebbero compromettere l'esperienza della visione.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+       Perché trovo solo alcuni film e non tutte le ultime uscite?
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>Questo non è un sito di news, ma una selezione curata.</strong> Nel blog sono inseriti solo film che ritengo abbiano un "perché": che siano piccoli capolavori nascosti o grandi produzioni che meritano davvero il tuo tempo.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+       Posso suggerire un film da inserire nella selezione?
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>Certamente!</strong> Se hai amato un film e pensi che si sposi con lo stile del blog, scrivimi pure nella sezione "Contattaci" o sui nostri canali social. Se il film è in linea con la filosofia del blog, lo inserirò sicuramente nella selezione.
+      </div>
+    </div>
+  </div>
+</div>
+     </section>
+
+
+    <!-- footer -->
+
+    <footer class="bg-danger text-white py-4">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-6">
+        <h4>Chi sono</h4>
+        <ul class="list-unstyled">
+          <li>Lorenzo Insigne</li>
+          <li>Attore, regista</li>
+          <li>P.IVA: 01234567890</li>
+        </ul>
+      </div>
+
+      <div class="col-md-6 text-md-end">
+        <h4>I nostri contatti</h4>
+        <ul class="list-unstyled d-flex justify-content-md-end gap-3">
+          <li><i class="bi bi-facebook fs-4"></i></li>
+          <li><i class="bi bi-instagram fs-4"></i></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+        
+
+
+    <!-- js bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
